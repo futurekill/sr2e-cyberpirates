@@ -1,7 +1,7 @@
 # Shadowrun 2E: Cyberpirates!
 
 Content from *Cyberpirates!* (FASA 7124) for the
-[Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) on Foundry VTT v13:
+[Shadowrun 2nd Edition system](https://github.com/futurekill/sr2e-foundryvtt) on Foundry VTT v13 or v14:
 Edges & Flaws (in the Shadowrun Companion's format), the Diving and Ship skills, weapons,
 diving gear, cyberware, critters, small craft, the African totems (selectable on the Magic tab,
 with their spell and conjuring dice), and reference journals: ancestor spirits and Divination, a
